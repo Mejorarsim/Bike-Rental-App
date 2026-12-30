@@ -2,7 +2,7 @@
 
 A desktop bike rental management system written in Python with Tkinter and SQLite. It has a map based interface and three roles: users who rent bikes, operators who look after them, and a manager who runs the fleet. It covers four cities: Glasgow, Edinburgh, Aberdeen and Dundee.
 
-This was built as a team project (Team M 15). A recorded walkthrough is in [`Project Walkthrough.mp4`](./Project%20Walkthrough.mp4).
+The project was originally named Team_M_15_Project. A recorded walkthrough is in [`Project Walkthrough.mp4`](./Project%20Walkthrough.mp4).
 
 ## Features
 
@@ -38,7 +38,7 @@ These accounts exist in the bundled demo database. Every password is `123456`.
 
 | Role | City | Username |
 | --- | --- | --- |
-| Manager | All | `admin@qq.com` |
+| Manager | | `admin@qq.com` |
 | Operator | Glasgow | `Glasgow@qq.com` |
 | Operator | Edinburgh | `Edinburgh@qq.com` |
 | Operator | Aberdeen | `Aberdeen@qq.com` |
@@ -97,10 +97,6 @@ Bike-Rental-App/
 ├── opertorPage.py          # Operator screens
 ├── opertorReportInfo.py    # Operator report details
 ├── managerPage.py          # Manager screens
-├── man3.py, bikeAdd.py, bikeInfo.py   # Manager and bike helper screens
-└── test/                   # Test scripts and a map prototype
+├── man3.py, bikeAdd.py, bikeInfo.py   # Additional screens: charts, add bike, bike details
+└── test/                   # testing.py, testing2.py and map.html
 ```
-
-## Limitations
-
-This is a coursework project, not production software. SQL statements are built with string formatting, so the code should not be reused as is where input is untrusted.
